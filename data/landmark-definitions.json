@@ -1,0 +1,510 @@
+{
+  "dataset": "landmark-definitions",
+  "version": "1.0.0",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Facial measurement norms and face shape statistics by The Face Report (https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0",
+    "copyright": "Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)"
+  },
+  "source_url": "https://thefacereport.com/guides/how-face-shape-detection-works",
+  "model": {
+    "name": "MediaPipe Face Landmarker",
+    "package": "@mediapipe/tasks-vision",
+    "package_version": "0.10.32",
+    "total_landmarks": 478,
+    "canonical_reference": "https://github.com/google-ai-edge/mediapipe/blob/master/mediapipe/modules/face_geometry/data/canonical_face_model_uv_visualization.png"
+  },
+  "landmarks": [
+    {
+      "index": 10,
+      "group": "midline",
+      "name": "foreheadTop",
+      "anatomical_description": "Top of visible face mesh on upper forehead (below hairline)",
+      "used_in": [
+        "facial-index",
+        "midface",
+        "lower-third",
+        "nose-face",
+        "canthal-tilt",
+        "face-shape"
+      ]
+    },
+    {
+      "index": 151,
+      "group": "midline",
+      "name": "foreheadCenter",
+      "anatomical_description": "Central forehead midline point",
+      "used_in": [
+        "canthal-tilt"
+      ]
+    },
+    {
+      "index": 6,
+      "group": "midline",
+      "name": "noseBridge",
+      "anatomical_description": "Nasal bridge / nasion proxy on midline",
+      "used_in": [
+        "nose-face",
+        "canthal-tilt"
+      ]
+    },
+    {
+      "index": 1,
+      "group": "midline",
+      "name": "noseTip",
+      "anatomical_description": "Pronasale / nose tip on midline",
+      "used_in": [
+        "nose-face"
+      ]
+    },
+    {
+      "index": 2,
+      "group": "midline",
+      "name": "noseBase",
+      "anatomical_description": "Subnasale / nose base on midline",
+      "used_in": [
+        "midface",
+        "lower-third",
+        "canthal-tilt"
+      ]
+    },
+    {
+      "index": 0,
+      "group": "mouth",
+      "name": "upperLipTop",
+      "anatomical_description": "Upper vermilion border center (also midline.upperLipCenter)",
+      "used_in": [
+        "fwhr",
+        "lip-ratio"
+      ]
+    },
+    {
+      "index": 17,
+      "group": "mouth",
+      "name": "lowerLipBottom",
+      "anatomical_description": "Lower vermilion border center (also midline.lowerLipCenter)",
+      "used_in": [
+        "lip-ratio"
+      ]
+    },
+    {
+      "index": 13,
+      "group": "mouth",
+      "name": "upperLipCenter",
+      "anatomical_description": "Inner upper lip center",
+      "used_in": [
+        "mouth-geometry"
+      ]
+    },
+    {
+      "index": 14,
+      "group": "mouth",
+      "name": "lowerLipCenter",
+      "anatomical_description": "Inner lower lip center",
+      "used_in": [
+        "mouth-geometry"
+      ]
+    },
+    {
+      "index": 61,
+      "group": "mouth",
+      "name": "leftCorner",
+      "anatomical_description": "Image-left mouth corner (cheilion)",
+      "used_in": [
+        "mouth-width",
+        "nose-width",
+        "lip-ratio",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 291,
+      "group": "mouth",
+      "name": "rightCorner",
+      "anatomical_description": "Image-right mouth corner (cheilion)",
+      "used_in": [
+        "mouth-width",
+        "nose-width",
+        "lip-ratio",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 152,
+      "group": "midline",
+      "name": "chinBottom",
+      "anatomical_description": "Menton / lowest point of chin on midline",
+      "used_in": [
+        "facial-index",
+        "midface",
+        "lower-third",
+        "nose-face",
+        "canthal-tilt",
+        "face-shape"
+      ]
+    },
+    {
+      "index": 133,
+      "group": "left_eye",
+      "name": "innerCorner",
+      "anatomical_description": "Image-left medial canthus (inner eye corner)",
+      "used_in": [
+        "eye-spacing",
+        "canthal-tilt",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 33,
+      "group": "left_eye",
+      "name": "outerCorner",
+      "anatomical_description": "Image-left lateral canthus (outer eye corner)",
+      "used_in": [
+        "eye-spacing",
+        "canthal-tilt",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 159,
+      "group": "left_eye",
+      "name": "top",
+      "anatomical_description": "Image-left upper eyelid midpoint",
+      "used_in": [
+        "fwhr",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 145,
+      "group": "left_eye",
+      "name": "bottom",
+      "anatomical_description": "Image-left lower eyelid midpoint",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 468,
+      "group": "left_eye",
+      "name": "center",
+      "anatomical_description": "Image-left iris center (478-point refined iris landmark)",
+      "used_in": [
+        "ipd"
+      ]
+    },
+    {
+      "index": 362,
+      "group": "right_eye",
+      "name": "innerCorner",
+      "anatomical_description": "Image-right medial canthus (inner eye corner)",
+      "used_in": [
+        "eye-spacing",
+        "canthal-tilt",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 263,
+      "group": "right_eye",
+      "name": "outerCorner",
+      "anatomical_description": "Image-right lateral canthus (outer eye corner)",
+      "used_in": [
+        "eye-spacing",
+        "canthal-tilt",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 386,
+      "group": "right_eye",
+      "name": "top",
+      "anatomical_description": "Image-right upper eyelid midpoint",
+      "used_in": [
+        "fwhr",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 374,
+      "group": "right_eye",
+      "name": "bottom",
+      "anatomical_description": "Image-right lower eyelid midpoint",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 473,
+      "group": "right_eye",
+      "name": "center",
+      "anatomical_description": "Image-right iris center (478-point refined iris landmark)",
+      "used_in": [
+        "ipd"
+      ]
+    },
+    {
+      "index": 107,
+      "group": "left_eyebrow",
+      "name": "inner",
+      "anatomical_description": "Image-left inner eyebrow",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 105,
+      "group": "left_eyebrow",
+      "name": "peak",
+      "anatomical_description": "Image-left eyebrow peak / arch",
+      "used_in": [
+        "midface",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 70,
+      "group": "left_eyebrow",
+      "name": "outer",
+      "anatomical_description": "Image-left outer eyebrow tail",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 336,
+      "group": "right_eyebrow",
+      "name": "inner",
+      "anatomical_description": "Image-right inner eyebrow",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 334,
+      "group": "right_eyebrow",
+      "name": "peak",
+      "anatomical_description": "Image-right eyebrow peak / arch",
+      "used_in": [
+        "midface",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 300,
+      "group": "right_eyebrow",
+      "name": "outer",
+      "anatomical_description": "Image-right outer eyebrow tail",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 129,
+      "group": "nose",
+      "name": "leftAla",
+      "anatomical_description": "Image-left nasal ala (nostril outer edge)",
+      "used_in": [
+        "nose-width",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 358,
+      "group": "nose",
+      "name": "rightAla",
+      "anatomical_description": "Image-right nasal ala (nostril outer edge)",
+      "used_in": [
+        "nose-width",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 54,
+      "group": "forehead",
+      "name": "leftForehead",
+      "anatomical_description": "Image-left forehead width anchor for face shape",
+      "used_in": [
+        "face-shape"
+      ]
+    },
+    {
+      "index": 284,
+      "group": "forehead",
+      "name": "rightForehead",
+      "anatomical_description": "Image-right forehead width anchor for face shape",
+      "used_in": [
+        "face-shape"
+      ]
+    },
+    {
+      "index": 127,
+      "group": "jaw",
+      "name": "leftTemple",
+      "anatomical_description": "Image-left temple contour point",
+      "used_in": [
+        "symmetry"
+      ]
+    },
+    {
+      "index": 234,
+      "group": "jaw",
+      "name": "leftCheekbone",
+      "anatomical_description": "Image-left zygomatic / cheekbone widest point",
+      "used_in": [
+        "fwhr",
+        "facial-index",
+        "ipd",
+        "mandible-width",
+        "mouth-width",
+        "face-shape",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 172,
+      "group": "jaw",
+      "name": "leftJaw",
+      "anatomical_description": "Image-left gonion / jaw corner",
+      "used_in": [
+        "mandible-width",
+        "face-shape",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 397,
+      "group": "jaw",
+      "name": "rightJaw",
+      "anatomical_description": "Image-right gonion / jaw corner",
+      "used_in": [
+        "mandible-width",
+        "face-shape",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 454,
+      "group": "jaw",
+      "name": "rightCheekbone",
+      "anatomical_description": "Image-right zygomatic / cheekbone widest point",
+      "used_in": [
+        "fwhr",
+        "facial-index",
+        "ipd",
+        "mandible-width",
+        "mouth-width",
+        "face-shape",
+        "symmetry"
+      ]
+    },
+    {
+      "index": 356,
+      "group": "jaw",
+      "name": "rightTemple",
+      "anatomical_description": "Image-right temple contour point",
+      "used_in": [
+        "symmetry"
+      ]
+    }
+  ],
+  "symmetry_pairs": [
+    {
+      "left": 33,
+      "right": 263,
+      "feature": "eye",
+      "feature_weight": 0.25,
+      "description": "Outer eye corners"
+    },
+    {
+      "left": 133,
+      "right": 362,
+      "feature": "eye",
+      "feature_weight": 0.25,
+      "description": "Inner eye corners"
+    },
+    {
+      "left": 159,
+      "right": 386,
+      "feature": "eye",
+      "feature_weight": 0.25,
+      "description": "Upper eyelid midpoints"
+    },
+    {
+      "left": 145,
+      "right": 374,
+      "feature": "eye",
+      "feature_weight": 0.25,
+      "description": "Lower eyelid midpoints"
+    },
+    {
+      "left": 107,
+      "right": 336,
+      "feature": "eyebrow",
+      "feature_weight": 0.15,
+      "description": "Inner eyebrows"
+    },
+    {
+      "left": 105,
+      "right": 334,
+      "feature": "eyebrow",
+      "feature_weight": 0.15,
+      "description": "Eyebrow peaks"
+    },
+    {
+      "left": 70,
+      "right": 300,
+      "feature": "eyebrow",
+      "feature_weight": 0.15,
+      "description": "Outer eyebrows"
+    },
+    {
+      "left": 129,
+      "right": 358,
+      "feature": "nose",
+      "feature_weight": 0.1,
+      "description": "Nasal alae (nostril edges)"
+    },
+    {
+      "left": 61,
+      "right": 291,
+      "feature": "mouth",
+      "feature_weight": 0.15,
+      "description": "Mouth corners"
+    },
+    {
+      "left": 127,
+      "right": 356,
+      "feature": "jaw",
+      "feature_weight": 0.35,
+      "description": "Temples"
+    },
+    {
+      "left": 234,
+      "right": 454,
+      "feature": "jaw",
+      "feature_weight": 0.35,
+      "description": "Cheekbones"
+    },
+    {
+      "left": 172,
+      "right": 397,
+      "feature": "jaw",
+      "feature_weight": 0.35,
+      "description": "Jaw corners"
+    }
+  ],
+  "harmony_component_weights": {
+    "symmetry": 0.35,
+    "golden_ratio": 0.15,
+    "thirds": 0.25,
+    "fifths": 0.25
+  },
+  "visible_thirds_reference_v4": {
+    "upper_percent": 16,
+    "middle_percent": 43,
+    "lower_percent": 41,
+    "note": "Pose-corrected median split over the visible mesh (point 10 to chin, 2026-12-03, n=36,895). Typical measured split, not an aesthetic ideal."
+  }
+}

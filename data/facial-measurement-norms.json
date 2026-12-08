@@ -1,0 +1,374 @@
+{
+  "dataset": "facial-measurement-norms",
+  "version": "1.0.0",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Facial measurement norms and face shape statistics by The Face Report (https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0",
+    "copyright": "Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)"
+  },
+  "source_url": "https://thefacereport.com/guides/facial-measurement-norms",
+  "snapshot": {
+    "n_analyses": 36895,
+    "date_utc": "2026-12-03",
+    "window_utc": "2026-12-03T00:00:00Z/2026-12-04T00:00:00Z",
+    "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+    "landmark_model": "MediaPipe Face Landmarker (@mediapipe/tasks-vision 0.10.32, 478 3D landmarks)",
+    "pose_correction": "3D mesh frontalization via inverse rotation of MediaPipe facial transformation matrix for 11 ratios; live visible mesh for face length-to-width (facial-index).",
+    "demographics_stored": false,
+    "unit_of_observation": "analysis (self-selected free-tool scans; repeat scans by the same person may be included)"
+  },
+  "measurements": [
+    {
+      "id": "canthal-tilt",
+      "label": "Canthal tilt",
+      "unit": "degrees",
+      "mesh_space": "frontalized",
+      "definition": "Average inner-to-outer eye-corner angle against a fitted face-horizontal axis after head-pose correction. Positive = outer corner higher.",
+      "formula": "mean(atan2(vertical_L, lateral_L), atan2(vertical_R, lateral_R)) in degrees against midline-orthogonal axis",
+      "mediapipe_landmarks": [
+        133,
+        33,
+        362,
+        263,
+        10,
+        151,
+        6,
+        2,
+        152
+      ],
+      "percentiles": {
+        "p05": -1.0,
+        "p10": -0.2,
+        "p25": 1.3,
+        "p50": 2.8,
+        "p75": 4.3,
+        "p90": 5.7,
+        "p95": 6.5
+      },
+      "mean": 2.78,
+      "calculator_reference_band": {
+        "min": 0.5,
+        "max": 5.5
+      },
+      "note": "A mild positive tilt is the norm, not the exception: three quarters of pose-corrected faces measure above +1.3°, and only about one in ten sits at or below zero. Before pose correction, chin-down selfies pulled the unfiltered median near +3.9°; with head pitch removed it sits at +2.8°."
+    },
+    {
+      "id": "eye-spacing",
+      "label": "Eye spacing",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Distance between the inner eye corners divided by the average visible width of one eye.",
+      "formula": "distance(133, 362) / ((distance(33, 133) + distance(263, 362)) / 2)",
+      "mediapipe_landmarks": [
+        133,
+        362,
+        33,
+        263
+      ],
+      "percentiles": {
+        "p05": 1.09,
+        "p10": 1.12,
+        "p25": 1.18,
+        "p50": 1.25,
+        "p75": 1.32,
+        "p90": 1.4,
+        "p95": 1.45
+      },
+      "mean": 1.25,
+      "calculator_reference_band": {
+        "min": 1.14,
+        "max": 1.36
+      },
+      "note": "The art-class rule of one eye-width between the eyes (1.0) is below the 5th percentile on measured photos: the typical gap is about 1.25 eye-widths. Close-set and wide-set are both within the normal spread."
+    },
+    {
+      "id": "fwhr",
+      "label": "Face width-to-height (fWHR)",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Cheekbone width divided by the visible upper-face height (upper-eyelid midpoint to upper lip). A calculator-specific variant of the research fWHR.",
+      "formula": "distance(234, 454) / distance(midpoint(159, 386), 0)",
+      "mediapipe_landmarks": [
+        234,
+        454,
+        159,
+        386,
+        0
+      ],
+      "percentiles": {
+        "p05": 1.8,
+        "p10": 1.86,
+        "p25": 1.95,
+        "p50": 2.06,
+        "p75": 2.17,
+        "p90": 2.3,
+        "p95": 2.39
+      },
+      "mean": 2.07,
+      "calculator_reference_band": {
+        "min": 1.9,
+        "max": 2.2
+      },
+      "note": "Research fWHR (brow to upper lip) usually reports means near 1.8–2.0; this eyelid-anchored, pose-corrected version runs a little higher (median 2.06), so compare only with this calculator's own band, not with study figures."
+    },
+    {
+      "id": "facial-index",
+      "label": "Face length-to-width",
+      "unit": "ratio",
+      "mesh_space": "live_visible_mesh",
+      "definition": "Visible face-mesh height (mesh top to chin) divided by cheekbone width.",
+      "formula": "distance(10, 152) / distance(234, 454)",
+      "mediapipe_landmarks": [
+        10,
+        152,
+        234,
+        454
+      ],
+      "percentiles": {
+        "p05": 1.11,
+        "p10": 1.14,
+        "p25": 1.18,
+        "p50": 1.22,
+        "p75": 1.27,
+        "p90": 1.31,
+        "p95": 1.34
+      },
+      "mean": 1.23,
+      "calculator_reference_band": null,
+      "note": "The mesh top sits below the hairline, so this is shorter than a hairline-to-chin index. 1.22 is the middle; below about 1.14 the face reads round or square, above about 1.31 oblong. The calculator has no band for it: the same number is scored once, as the golden ratio."
+    },
+    {
+      "id": "ipd",
+      "label": "Pupil distance / face width",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Distance between the iris centres divided by cheekbone width.",
+      "formula": "distance(468, 473) / distance(234, 454)",
+      "mediapipe_landmarks": [
+        468,
+        473,
+        234,
+        454
+      ],
+      "percentiles": {
+        "p05": 0.43,
+        "p10": 0.45,
+        "p25": 0.46,
+        "p50": 0.48,
+        "p75": 0.5,
+        "p90": 0.51,
+        "p95": 0.52
+      },
+      "mean": 0.48,
+      "calculator_reference_band": {
+        "min": 0.45,
+        "max": 0.51
+      },
+      "note": "One of the tightest distributions on the face: 90% of people fall within 0.43–0.52. For pupillary distance in millimetres, see the PD tool - photos have no scale until the iris supplies one."
+    },
+    {
+      "id": "midface",
+      "label": "Midface length",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Brow midpoint to nose base as a share of visible face height.",
+      "formula": "distance(midpoint(105, 334), 2) / distance(10, 152)",
+      "mediapipe_landmarks": [
+        105,
+        334,
+        2,
+        10,
+        152
+      ],
+      "percentiles": {
+        "p05": 0.39,
+        "p10": 0.4,
+        "p25": 0.41,
+        "p50": 0.43,
+        "p75": 0.45,
+        "p90": 0.46,
+        "p95": 0.47
+      },
+      "mean": 0.43,
+      "calculator_reference_band": {
+        "min": 0.4,
+        "max": 0.46
+      },
+      "note": "The visible-mesh denominator makes this share larger than a hairline-based third. The calculator's band (0.40–0.46) is centred on the 0.43 median; the top tenth of pose-corrected faces read 0.46 or above."
+    },
+    {
+      "id": "lower-third",
+      "label": "Lower face length",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Nose base to chin as a share of visible face height.",
+      "formula": "distance(2, 152) / distance(10, 152)",
+      "mediapipe_landmarks": [
+        2,
+        152,
+        10
+      ],
+      "percentiles": {
+        "p05": 0.37,
+        "p10": 0.38,
+        "p25": 0.39,
+        "p50": 0.41,
+        "p75": 0.42,
+        "p90": 0.44,
+        "p95": 0.45
+      },
+      "mean": 0.41,
+      "calculator_reference_band": {
+        "min": 0.38,
+        "max": 0.43
+      },
+      "note": "Midface plus lower face account for roughly 84% of the visible mesh height; the remaining 16% is the strip from brow to mesh top, which is why the classic 'equal thirds' cannot be read off this mesh directly."
+    },
+    {
+      "id": "mandible-width",
+      "label": "Jaw-to-cheekbone width",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Detected jaw width divided by cheekbone width.",
+      "formula": "distance(172, 397) / distance(234, 454)",
+      "mediapipe_landmarks": [
+        172,
+        397,
+        234,
+        454
+      ],
+      "percentiles": {
+        "p05": 0.75,
+        "p10": 0.76,
+        "p25": 0.77,
+        "p50": 0.79,
+        "p75": 0.81,
+        "p90": 0.83,
+        "p95": 0.84
+      },
+      "mean": 0.79,
+      "calculator_reference_band": {
+        "min": 0.76,
+        "max": 0.82
+      },
+      "note": "Very tight: almost everyone measures 0.75–0.84. A wide jaw relative to the cheekbones is more than 0.83; a strongly tapered one under 0.76."
+    },
+    {
+      "id": "mouth-width",
+      "label": "Mouth width / face width",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Mouth-corner width divided by cheekbone width.",
+      "formula": "distance(61, 291) / distance(234, 454)",
+      "mediapipe_landmarks": [
+        61,
+        291,
+        234,
+        454
+      ],
+      "percentiles": {
+        "p05": 0.32,
+        "p10": 0.33,
+        "p25": 0.35,
+        "p50": 0.37,
+        "p75": 0.4,
+        "p90": 0.43,
+        "p95": 0.45
+      },
+      "mean": 0.38,
+      "calculator_reference_band": {
+        "min": 0.34,
+        "max": 0.41
+      },
+      "note": "Expression moves this more than any other ratio; a relaxed, closed mouth is the comparable state. The median sits right inside the calculator's band."
+    },
+    {
+      "id": "nose-width",
+      "label": "Nose / mouth width",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Nostril (alar) width divided by mouth width.",
+      "formula": "distance(129, 358) / distance(61, 291)",
+      "mediapipe_landmarks": [
+        129,
+        358,
+        61,
+        291
+      ],
+      "percentiles": {
+        "p05": 0.72,
+        "p10": 0.75,
+        "p25": 0.8,
+        "p50": 0.84,
+        "p75": 0.88,
+        "p90": 0.92,
+        "p95": 0.94
+      },
+      "mean": 0.84,
+      "calculator_reference_band": {
+        "min": 0.76,
+        "max": 0.9
+      },
+      "note": "The nose is usually a little narrower than the mouth; a nose as wide as the mouth (1.0) is beyond the 95th percentile in this set."
+    },
+    {
+      "id": "nose-face",
+      "label": "Nose length / face height",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Nose bridge to tip as a share of visible face height.",
+      "formula": "distance(6, 1) / distance(10, 152)",
+      "mediapipe_landmarks": [
+        6,
+        1,
+        10,
+        152
+      ],
+      "percentiles": {
+        "p05": 0.19,
+        "p10": 0.19,
+        "p25": 0.2,
+        "p50": 0.21,
+        "p75": 0.21,
+        "p90": 0.22,
+        "p95": 0.23
+      },
+      "mean": 0.21,
+      "calculator_reference_band": {
+        "min": 0.19,
+        "max": 0.23
+      },
+      "note": "Ninety percent of pose-corrected noses fall between 0.19 and 0.23 of the visible face height - a narrow band, which is why a nose reads 'long' after a small change."
+    },
+    {
+      "id": "lip-ratio",
+      "label": "Lip fullness",
+      "unit": "ratio",
+      "mesh_space": "frontalized",
+      "definition": "Outer-lip height (top of upper lip to bottom of lower lip) divided by mouth width.",
+      "formula": "distance(0, 17) / distance(61, 291)",
+      "mediapipe_landmarks": [
+        0,
+        17,
+        61,
+        291
+      ],
+      "percentiles": {
+        "p05": 0.27,
+        "p10": 0.29,
+        "p25": 0.34,
+        "p50": 0.39,
+        "p75": 0.44,
+        "p90": 0.5,
+        "p95": 0.53
+      },
+      "mean": 0.4,
+      "calculator_reference_band": {
+        "min": 0.3,
+        "max": 0.48
+      },
+      "note": "The widest relative spread on the face (the 95th percentile is roughly double the 5th). More than three quarters of measured faces sit inside the calculator's band, and a quarter read 0.44 or above, so 'full' lips are common, not rare."
+    }
+  ]
+}

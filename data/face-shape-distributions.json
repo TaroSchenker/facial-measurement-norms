@@ -1,0 +1,137 @@
+{
+  "dataset": "face-shape-distributions",
+  "version": "1.0.0",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Facial measurement norms and face shape statistics by The Face Report (https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0",
+    "copyright": "Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)"
+  },
+  "source_url": "https://thefacereport.com/guides/face-shape-statistics",
+  "upstream_csv_url": "https://thefacereport.com/data/face-shape-statistics-2026-08-01-to-2026-10-31-v1.csv",
+  "study": {
+    "period_start_utc": "2026-08-01",
+    "period_end_utc": "2026-10-31",
+    "days": 92,
+    "extracted_utc": "2026-11-12",
+    "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+    "denominator_analyses_with_shape": 2048842,
+    "all_analyses_saved": 2050324,
+    "analyses_without_shape": 1482,
+    "consecutive_repeat_pairs": 912324,
+    "monthly_totals": {
+      "august_2026": 485295,
+      "september_2026": 720051,
+      "october_2026": 843496
+    },
+    "note": "Shares are of analyses run on The Face Report, not of unique people or any general population. No demographics are stored. Classifier uses 6 shapes (no triangle/pear)."
+  },
+  "distributions": [
+    {
+      "face_shape": "Oval",
+      "analyses": 1003805,
+      "share_percent": 49.0,
+      "analyses_august": 233629,
+      "analyses_september": 351258,
+      "analyses_october": 418918
+    },
+    {
+      "face_shape": "Oblong",
+      "analyses": 296546,
+      "share_percent": 14.5,
+      "analyses_august": 70060,
+      "analyses_september": 102285,
+      "analyses_october": 124201
+    },
+    {
+      "face_shape": "Square",
+      "analyses": 291996,
+      "share_percent": 14.3,
+      "analyses_august": 70787,
+      "analyses_september": 106004,
+      "analyses_october": 115205
+    },
+    {
+      "face_shape": "Round",
+      "analyses": 203369,
+      "share_percent": 9.9,
+      "analyses_august": 49573,
+      "analyses_september": 71790,
+      "analyses_october": 82006
+    },
+    {
+      "face_shape": "Heart",
+      "analyses": 142197,
+      "share_percent": 6.9,
+      "analyses_august": 34207,
+      "analyses_september": 48794,
+      "analyses_october": 59196
+    },
+    {
+      "face_shape": "Diamond",
+      "analyses": 110929,
+      "share_percent": 5.4,
+      "analyses_august": 27039,
+      "analyses_september": 39920,
+      "analyses_october": 43970
+    }
+  ],
+  "repeat_scan_sensitivity_check": {
+    "date_utc": "2026-11-11",
+    "total_analyses": 27919,
+    "browser_sessions": 9191,
+    "counted_analyses": 27865,
+    "first_per_session_analyses": 9189,
+    "symmetry_check": {
+      "ge_90_all_percent": 10.6,
+      "ge_90_first_per_session_percent": 9.6,
+      "ge_95_all_percent": 0.7,
+      "ge_95_first_per_session_percent": 0.5,
+      "observed_max_score_snapshot": 97
+    },
+    "shapes": [
+      {
+        "face_shape": "Oval",
+        "all_analyses": 14120,
+        "all_share_percent": 50.7,
+        "first_per_session": 4625,
+        "first_share_percent": 50.3
+      },
+      {
+        "face_shape": "Oblong",
+        "all_analyses": 3731,
+        "all_share_percent": 13.4,
+        "first_per_session": 1327,
+        "first_share_percent": 14.4
+      },
+      {
+        "face_shape": "Square",
+        "all_analyses": 3768,
+        "all_share_percent": 13.5,
+        "first_per_session": 1260,
+        "first_share_percent": 13.7
+      },
+      {
+        "face_shape": "Round",
+        "all_analyses": 2832,
+        "all_share_percent": 10.2,
+        "first_per_session": 875,
+        "first_share_percent": 9.5
+      },
+      {
+        "face_shape": "Heart",
+        "all_analyses": 2052,
+        "all_share_percent": 7.4,
+        "first_per_session": 662,
+        "first_share_percent": 7.2
+      },
+      {
+        "face_shape": "Diamond",
+        "all_analyses": 1362,
+        "all_share_percent": 4.9,
+        "first_per_session": 440,
+        "first_share_percent": 4.8
+      }
+    ]
+  }
+}

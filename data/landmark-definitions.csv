@@ -1,0 +1,39 @@
+mediapipe_index,group,name,anatomical_description,used_in
+10,midline,foreheadTop,Top of visible face mesh on upper forehead (below hairline),facial-index; midface; lower-third; nose-face; canthal-tilt; face-shape
+151,midline,foreheadCenter,Central forehead midline point,canthal-tilt
+6,midline,noseBridge,Nasal bridge / nasion proxy on midline,nose-face; canthal-tilt
+1,midline,noseTip,Pronasale / nose tip on midline,nose-face
+2,midline,noseBase,Subnasale / nose base on midline,midface; lower-third; canthal-tilt
+0,mouth,upperLipTop,Upper vermilion border center (also midline.upperLipCenter),fwhr; lip-ratio
+17,mouth,lowerLipBottom,Lower vermilion border center (also midline.lowerLipCenter),lip-ratio
+13,mouth,upperLipCenter,Inner upper lip center,mouth-geometry
+14,mouth,lowerLipCenter,Inner lower lip center,mouth-geometry
+61,mouth,leftCorner,Image-left mouth corner (cheilion),mouth-width; nose-width; lip-ratio; symmetry
+291,mouth,rightCorner,Image-right mouth corner (cheilion),mouth-width; nose-width; lip-ratio; symmetry
+152,midline,chinBottom,Menton / lowest point of chin on midline,facial-index; midface; lower-third; nose-face; canthal-tilt; face-shape
+133,left_eye,innerCorner,Image-left medial canthus (inner eye corner),eye-spacing; canthal-tilt; symmetry
+33,left_eye,outerCorner,Image-left lateral canthus (outer eye corner),eye-spacing; canthal-tilt; symmetry
+159,left_eye,top,Image-left upper eyelid midpoint,fwhr; symmetry
+145,left_eye,bottom,Image-left lower eyelid midpoint,symmetry
+468,left_eye,center,Image-left iris center (478-point refined iris landmark),ipd
+362,right_eye,innerCorner,Image-right medial canthus (inner eye corner),eye-spacing; canthal-tilt; symmetry
+263,right_eye,outerCorner,Image-right lateral canthus (outer eye corner),eye-spacing; canthal-tilt; symmetry
+386,right_eye,top,Image-right upper eyelid midpoint,fwhr; symmetry
+374,right_eye,bottom,Image-right lower eyelid midpoint,symmetry
+473,right_eye,center,Image-right iris center (478-point refined iris landmark),ipd
+107,left_eyebrow,inner,Image-left inner eyebrow,symmetry
+105,left_eyebrow,peak,Image-left eyebrow peak / arch,midface; symmetry
+70,left_eyebrow,outer,Image-left outer eyebrow tail,symmetry
+336,right_eyebrow,inner,Image-right inner eyebrow,symmetry
+334,right_eyebrow,peak,Image-right eyebrow peak / arch,midface; symmetry
+300,right_eyebrow,outer,Image-right outer eyebrow tail,symmetry
+129,nose,leftAla,Image-left nasal ala (nostril outer edge),nose-width; symmetry
+358,nose,rightAla,Image-right nasal ala (nostril outer edge),nose-width; symmetry
+54,forehead,leftForehead,Image-left forehead width anchor for face shape,face-shape
+284,forehead,rightForehead,Image-right forehead width anchor for face shape,face-shape
+127,jaw,leftTemple,Image-left temple contour point,symmetry
+234,jaw,leftCheekbone,Image-left zygomatic / cheekbone widest point,fwhr; facial-index; ipd; mandible-width; mouth-width; face-shape; symmetry
+172,jaw,leftJaw,Image-left gonion / jaw corner,mandible-width; face-shape; symmetry
+397,jaw,rightJaw,Image-right gonion / jaw corner,mandible-width; face-shape; symmetry
+454,jaw,rightCheekbone,Image-right zygomatic / cheekbone widest point,fwhr; facial-index; ipd; mandible-width; mouth-width; face-shape; symmetry
+356,jaw,rightTemple,Image-right temple contour point,symmetry

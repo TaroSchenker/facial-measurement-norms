@@ -1,0 +1,172 @@
+{
+  "dataset": "shape-classifier-profiles",
+  "version": "1.0.0",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Facial measurement norms and face shape statistics by The Face Report (https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0",
+    "copyright": "Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)"
+  },
+  "source_url": "https://thefacereport.com/guides/how-face-shape-detection-works",
+  "classifier": {
+    "distance_metric": "weighted standardized Euclidean distance: sqrt(sum(weight_i * ((value_i - ideal_i) / tolerance_i)^2))",
+    "match_strength_formula": "100 / (1 + distance) (match strength, not a probability)",
+    "borderline_margin": 0.25,
+    "tolerances": {
+      "height_to_width": 0.1,
+      "forehead_to_face": 0.07,
+      "cheek_to_jaw": 0.1,
+      "jaw_angle_deg": 10
+    },
+    "weights": {
+      "height_to_width": {
+        "numerator": 5,
+        "denominator": 17,
+        "decimal": 0.294118
+      },
+      "forehead_to_face": {
+        "numerator": 4,
+        "denominator": 17,
+        "decimal": 0.235294
+      },
+      "cheek_to_jaw": {
+        "numerator": 5,
+        "denominator": 17,
+        "decimal": 0.294118
+      },
+      "jaw_angle_deg": {
+        "numerator": 3,
+        "denominator": 17,
+        "decimal": 0.176471
+      }
+    },
+    "landmarks_used": {
+      "face_height": [
+        10,
+        152
+      ],
+      "forehead_width": [
+        54,
+        284
+      ],
+      "cheekbone_width": [
+        234,
+        454
+      ],
+      "jaw_width": [
+        172,
+        397
+      ]
+    }
+  },
+  "profiles": [
+    {
+      "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+      "status": "live",
+      "shape": "oval",
+      "height_to_width": 1.24,
+      "forehead_to_face": 0.88,
+      "cheek_to_jaw": 1.26,
+      "jaw_angle_deg": 135
+    },
+    {
+      "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+      "status": "live",
+      "shape": "round",
+      "height_to_width": 1.13,
+      "forehead_to_face": 0.88,
+      "cheek_to_jaw": 1.2,
+      "jaw_angle_deg": 139
+    },
+    {
+      "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+      "status": "live",
+      "shape": "square",
+      "height_to_width": 1.16,
+      "forehead_to_face": 0.9,
+      "cheek_to_jaw": 1.2,
+      "jaw_angle_deg": 128
+    },
+    {
+      "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+      "status": "live",
+      "shape": "heart",
+      "height_to_width": 1.24,
+      "forehead_to_face": 0.92,
+      "cheek_to_jaw": 1.37,
+      "jaw_angle_deg": 132
+    },
+    {
+      "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+      "status": "live",
+      "shape": "oblong",
+      "height_to_width": 1.34,
+      "forehead_to_face": 0.88,
+      "cheek_to_jaw": 1.24,
+      "jaw_angle_deg": 135
+    },
+    {
+      "engine_version": "2026-12-04-frontal-mirror-burst-v4",
+      "status": "live",
+      "shape": "diamond",
+      "height_to_width": 1.24,
+      "forehead_to_face": 0.84,
+      "cheek_to_jaw": 1.31,
+      "jaw_angle_deg": 132
+    },
+    {
+      "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+      "status": "historical_aug_oct_2026_study",
+      "shape": "oval",
+      "height_to_width": 1.24,
+      "forehead_to_face": 0.88,
+      "cheek_to_jaw": 1.26,
+      "jaw_angle_deg": 137
+    },
+    {
+      "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+      "status": "historical_aug_oct_2026_study",
+      "shape": "round",
+      "height_to_width": 1.13,
+      "forehead_to_face": 0.88,
+      "cheek_to_jaw": 1.2,
+      "jaw_angle_deg": 141
+    },
+    {
+      "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+      "status": "historical_aug_oct_2026_study",
+      "shape": "square",
+      "height_to_width": 1.16,
+      "forehead_to_face": 0.9,
+      "cheek_to_jaw": 1.2,
+      "jaw_angle_deg": 130
+    },
+    {
+      "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+      "status": "historical_aug_oct_2026_study",
+      "shape": "heart",
+      "height_to_width": 1.24,
+      "forehead_to_face": 0.92,
+      "cheek_to_jaw": 1.37,
+      "jaw_angle_deg": 134
+    },
+    {
+      "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+      "status": "historical_aug_oct_2026_study",
+      "shape": "oblong",
+      "height_to_width": 1.34,
+      "forehead_to_face": 0.88,
+      "cheek_to_jaw": 1.24,
+      "jaw_angle_deg": 137
+    },
+    {
+      "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+      "status": "historical_aug_oct_2026_study",
+      "shape": "diamond",
+      "height_to_width": 1.24,
+      "forehead_to_face": 0.84,
+      "cheek_to_jaw": 1.31,
+      "jaw_angle_deg": 134
+    }
+  ]
+}

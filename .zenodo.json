@@ -1,0 +1,57 @@
+{
+  "title": "Facial Measurement Norms and Face Shape Statistics (MediaPipe 478 Landmarks)",
+  "upload_type": "dataset",
+  "description": "<p>Aggregate open reference dataset of facial measurement percentiles, face shape distributions, symmetry score bands, and reproducible MediaPipe 478-landmark geometric definitions from The Face Report. Includes: (1) percentiles (p05-p95) and means for 12 pose-corrected facial measurements across 36,895 analyses on 3 December 2026 (Engine v4); (2) six-class face shape distributions across 2,048,842 analyses and symmetry score bands across 2,015,960 analyses from 1 August to 31 October 2026, with a 1-day repeat-scan sensitivity check; (3) harmony and symmetry distributions across 43,183 analyses on 15 November 2026; and (4) exact MediaPipe Face Landmarker (0.10.32) indices and 6-shape classifier profiles. All data is aggregate and anonymous; no photos, individual landmarks, or demographic attributes are stored. JSON and CSV, CC BY 4.0.</p><p>Primary documentation and interactive tools: <a href=\"https://thefacereport.com/guides/facial-measurement-norms\">https://thefacereport.com/guides/facial-measurement-norms</a>, <a href=\"https://thefacereport.com/guides/face-shape-statistics\">https://thefacereport.com/guides/face-shape-statistics</a>, and <a href=\"https://thefacereport.com/guides/face-analysis-study\">https://thefacereport.com/guides/face-analysis-study</a>.</p><p>Credit line: Facial measurement norms and face shape statistics by <a href=\"https://thefacereport.com/guides/facial-measurement-norms\">The Face Report</a> (CC BY 4.0).</p>",
+  "creators": [
+    {
+      "name": "The Face Report",
+      "affiliation": "Known by One, LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "facial anthropometry",
+    "facial measurements",
+    "facial ratios",
+    "canthal tilt",
+    "fWHR",
+    "face shape",
+    "facial symmetry",
+    "MediaPipe",
+    "478 facial landmarks",
+    "computer vision",
+    "open data",
+    "JSON",
+    "CSV"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://thefacereport.com/guides/facial-measurement-norms",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://thefacereport.com/guides/face-shape-statistics",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://thefacereport.com/guides/face-analysis-study",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://thefacereport.com/guides/how-face-shape-detection-works",
+      "relation": "isDocumentedBy",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-08"
+}

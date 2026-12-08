@@ -1,0 +1,99 @@
+{
+  "dataset": "face-analysis-study",
+  "version": "1.0.0",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Facial measurement norms and face shape statistics by The Face Report (https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0",
+    "copyright": "Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)"
+  },
+  "source_url": "https://thefacereport.com/guides/face-analysis-study",
+  "snapshot": {
+    "n_analyses": 43183,
+    "date_utc": "2026-11-15",
+    "window_utc": "2026-11-15T00:00:00Z/2026-11-16T00:00:00Z",
+    "engine_version": "2026-11-13-thirds-medians-ratio-bands-v2",
+    "excluded_previous_engine_scans": 102,
+    "excluded_color_analyses": 71,
+    "note": "Single closed UTC day. Free scans are deleted after 2 days. Observed snapshot maximums are NOT ceilings; use percentiles (p90, p99, p999) for durable tail estimates."
+  },
+  "harmony_score": {
+    "scale": "0-100",
+    "mean": 74.4,
+    "median": 77,
+    "sd": 11.2,
+    "p90": 85,
+    "p99": 89,
+    "p999": 92,
+    "observed_snapshot_max": 94,
+    "bands": [
+      {
+        "harmony_score_band": "Below 50",
+        "share_percent": 4.4
+      },
+      {
+        "harmony_score_band": "50-59",
+        "share_percent": 6.1
+      },
+      {
+        "harmony_score_band": "60-69",
+        "share_percent": 13.5
+      },
+      {
+        "harmony_score_band": "70-79",
+        "share_percent": 36.7
+      },
+      {
+        "harmony_score_band": "80 and above",
+        "share_percent": 39.3
+      }
+    ]
+  },
+  "symmetry_score": {
+    "scale": "0-100",
+    "mean": 71.7,
+    "median": 77,
+    "sd": 18.9,
+    "p10": 45,
+    "p90": 90,
+    "observed_snapshot_max": 97
+  },
+  "face_shapes": [
+    {
+      "face_shape": "Oval",
+      "analyses": 21857,
+      "share_percent": 50.6,
+      "mean_harmony_score": 76.8
+    },
+    {
+      "face_shape": "Oblong",
+      "analyses": 5964,
+      "share_percent": 13.8,
+      "mean_harmony_score": 72.5
+    },
+    {
+      "face_shape": "Square",
+      "analyses": 5481,
+      "share_percent": 12.7,
+      "mean_harmony_score": 71.9
+    },
+    {
+      "face_shape": "Round",
+      "analyses": 4100,
+      "share_percent": 9.5,
+      "mean_harmony_score": 70.8
+    },
+    {
+      "face_shape": "Heart",
+      "analyses": 3352,
+      "share_percent": 7.8,
+      "mean_harmony_score": 70.3
+    },
+    {
+      "face_shape": "Diamond",
+      "analyses": 2429,
+      "share_percent": 5.6,
+      "mean_harmony_score": 75.9
+    }
+  ]
+}

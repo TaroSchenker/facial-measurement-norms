@@ -1,0 +1,63 @@
+{
+  "dataset": "symmetry-score-bands",
+  "version": "1.0.0",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Facial measurement norms and face shape statistics by The Face Report (https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0",
+    "copyright": "Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)"
+  },
+  "source_url": "https://thefacereport.com/guides/face-shape-statistics",
+  "upstream_csv_url": "https://thefacereport.com/data/symmetry-score-bands-2026-08-01-to-2026-10-31-v1.csv",
+  "study": {
+    "period_start_utc": "2026-08-01",
+    "period_end_utc": "2026-10-31",
+    "days": 92,
+    "extracted_utc": "2026-11-12",
+    "engine_version": "2026-07-22-symmetry-v3-face-shape-v2",
+    "base_analyses_with_stored_symmetry_count": 2015960,
+    "median_band": "75 to 79",
+    "analyses_ge_90": 198207,
+    "analyses_ge_95": 8874,
+    "share_ge_90_percent": 9.8,
+    "share_ge_95_percent": 0.4,
+    "note": "Daily five-point score histogram cells with fewer than 10 analyses are suppressed at storage time, so the stored symmetry base (2,015,960) is slightly smaller than total analyses with a face shape (2,048,842)."
+  },
+  "bands": [
+    {
+      "symmetry_score_band": "Below 50",
+      "analyses": 268260,
+      "share_percent": 13.3
+    },
+    {
+      "symmetry_score_band": "50 to 59",
+      "analyses": 157349,
+      "share_percent": 7.8
+    },
+    {
+      "symmetry_score_band": "60 to 69",
+      "analyses": 273769,
+      "share_percent": 13.6
+    },
+    {
+      "symmetry_score_band": "70 to 79",
+      "analyses": 467439,
+      "share_percent": 23.2
+    },
+    {
+      "symmetry_score_band": "80 to 89",
+      "analyses": 650936,
+      "share_percent": 32.3
+    },
+    {
+      "symmetry_score_band": "90 to 94",
+      "analyses": 189333,
+      "share_percent": 9.4
+    },
+    {
+      "symmetry_score_band": "95 to 100",
+      "analyses": 8874,
+      "share_percent": 0.4
+    }
+  ]
+}

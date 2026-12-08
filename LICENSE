@@ -1,0 +1,31 @@
+Facial Measurement Norms & Face Shape Statistics
+(data/*.json, data/*.csv, README.md, DATA_DICTIONARY.md)
+Copyright 2026 Known by One, LLC, publisher of The Face Report (https://thefacereport.com)
+
+Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format for any purpose,
+  even commercially.
+- Adapt — remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the licence, and
+  indicate if changes were made. You may do so in any reasonable manner, but not in any
+  way that suggests the licensor endorses you or your use.
+- No additional restrictions — You may not apply legal terms or technological measures
+  that legally restrict others from doing anything the licence permits.
+
+Suggested attribution:
+Facial measurement norms and face shape statistics by The Face Report
+(https://thefacereport.com/guides/facial-measurement-norms), CC BY 4.0.
+
+----------------------------------------------------------------------
+
+Notes on third-party software references
+
+MediaPipe and MediaPipe Face Landmarker are software developed by Google LLC
+(Apache License 2.0). Landmark indices (0–477) refer to the public MediaPipe
+Face Landmarker canonical 478-point mesh topology and are cited solely to make
+these geometric definitions reproducible.
