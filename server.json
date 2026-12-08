@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.TaroSchenker/facial-measurement-norms",
+  "title": "The Face Report",
+  "description": "Face shape classifier, haircut/glasses/beard styling by shape, and 2M+ face shape statistics.",
+  "repository": {
+    "url": "https://github.com/TaroSchenker/facial-measurement-norms",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://thefacereport.com/plugin",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thefacereport.com/api/mcp"
+    }
+  ]
+}
