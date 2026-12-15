@@ -1,5 +1,9 @@
 # Facial Measurement Norms & Face Shape Statistics (JSON and CSV)
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-thefacereport%2Ffacial--measurement--norms-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/thefacereport/facial-measurement-norms)
+[![The Face Report MCP connector](https://glama.ai/mcp/connectors/com.thefacereport/face-shape-hairstyle-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.thefacereport/face-shape-hairstyle-finder)
+
 Aggregate facial measurement percentiles, face shape distributions, symmetry score bands, and MediaPipe 478-landmark geometric definitions from [The Face Report](https://thefacereport.com).
 
 - **12 facial measurement norms (p05–p95 + mean)** across **36,895** pose-corrected analyses (closed UTC day `2026-12-03`, Engine v4)
@@ -9,11 +13,37 @@ Aggregate facial measurement percentiles, face shape distributions, symmetry sco
 
 All data is aggregate and anonymous — no photos, no facial landmark coordinates of individuals, no names, and no demographic attributes are included or stored. Licensed under **CC BY 4.0**.
 
-Primary documentation and interactive tools:
+Mirrors and primary documentation:
+- **Hugging Face Dataset:** [thefacereport/facial-measurement-norms](https://huggingface.co/datasets/thefacereport/facial-measurement-norms) (7 tabular configs in Dataset Viewer)
+- **Official MCP Registry:** `io.github.TaroSchenker/facial-measurement-norms` ([`server.json`](server.json)) · **Glama Connector (Rated A):** [com.thefacereport/face-shape-hairstyle-finder](https://glama.ai/mcp/connectors/com.thefacereport/face-shape-hairstyle-finder)
 - [Facial Measurement Norms](https://thefacereport.com/guides/facial-measurement-norms)
 - [Face Shape Statistics (2,048,842 analyses)](https://thefacereport.com/guides/face-shape-statistics)
 - [Face Analysis Study (43,183 analyses)](https://thefacereport.com/guides/face-analysis-study)
 - [How Face Shape Detection Works (code & method)](https://thefacereport.com/guides/how-face-shape-detection-works)
+
+---
+
+## Remote MCP Server (Streamable HTTP)
+
+The Face Report exposes a public, read-only Model Context Protocol (MCP) server (Streamable HTTP over `POST`, no API key, no sign-in, no photo upload), declared in [`server.json`](server.json):
+
+- **Endpoint:** `https://thefacereport.com/api/mcp`
+- **Documentation:** https://thefacereport.com/plugin
+- **Glama listing & Inspector:** [Glama connector](https://glama.ai/mcp/connectors/com.thefacereport/face-shape-hairstyle-finder) (browse tool schemas, check quality score, or test online with [Glama MCP Inspector](https://glama.ai/mcp/inspector))
+- **Tools (3, read-only):**
+  1. `find_face_shape` — classify face shape (oval, round, square, heart, oblong, diamond) from four multiple-choice observations using the same classifier rules packaged here.
+  2. `styles_for_face_shape` — return recommended haircuts, glasses frames, and beard styles for a given face shape.
+  3. `face_shape_statistics` — return the 2,048,842-analysis face shape distribution and symmetry bands.
+
+```json
+{
+  "mcpServers": {
+    "the-face-report": {
+      "url": "https://thefacereport.com/api/mcp"
+    }
+  }
+}
+```
 
 ---
 
@@ -88,6 +118,15 @@ In the same 92-day window, **9.8%** of analyses with stored symmetry counts (`19
 
 ## Quickstart
 
+### Hugging Face Datasets
+
+```python
+from datasets import load_dataset
+
+norms = load_dataset("thefacereport/facial-measurement-norms", split="train")
+shapes = load_dataset("thefacereport/facial-measurement-norms", "face_shape_distributions", split="train")
+```
+
 ### Python
 
 ```python
@@ -122,25 +161,6 @@ for (const m of norms.measurements) {
 
 const v4Profiles = profiles.profiles.filter((p) => p.status === "live");
 console.log("Loaded live Engine v4 shape profiles:", v4Profiles.map((p) => p.shape));
-```
-
----
-
-## MCP Server (Remote HTTP)
-
-The Face Report also exposes a public, read-only Model Context Protocol (MCP) server (Streamable HTTP over `POST`, no API key, no photo sent):
-
-- **Endpoint:** `https://thefacereport.com/api/mcp`
-- **Tools:** `find_face_shape` (four-observation face-shape classifier), `styles_for_face_shape` (hairstyles, glasses frames, beard styles), and `face_shape_statistics` (returns the 2,048,842-analysis face-shape distribution).
-
-```json
-{
-  "mcpServers": {
-    "the-face-report": {
-      "url": "https://thefacereport.com/api/mcp"
-    }
-  }
-}
 ```
 
 ---
