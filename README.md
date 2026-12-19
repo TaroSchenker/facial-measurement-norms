@@ -2,6 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-thefacereport%2Ffacial--measurement--norms-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/thefacereport/facial-measurement-norms)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25418224.svg)](https://doi.org/10.5281/zenodo.25418224)
 [![The Face Report MCP connector](https://glama.ai/mcp/connectors/com.thefacereport/face-shape-hairstyle-finder/badges/score.svg)](https://glama.ai/mcp/connectors/com.thefacereport/face-shape-hairstyle-finder)
 
 Aggregate facial measurement percentiles, face shape distributions, symmetry score bands, and MediaPipe 478-landmark geometric definitions from [The Face Report](https://thefacereport.com).
@@ -182,6 +183,7 @@ If you use these tables or landmark definitions in research, journalism, benchma
   year         = 2026,
   publisher    = {Known by One, LLC},
   version      = {1.0.0},
+  doi          = {10.5281/zenodo.25418224},
   url          = {https://thefacereport.com/guides/facial-measurement-norms},
   note         = {Aggregate percentiles (n = 36,895, 3 Dec 2026) and face shape / symmetry distributions (n = 2,048,842, Aug-Oct 2026). CC BY 4.0.}
 }
